@@ -16,7 +16,7 @@ dependencyResolutionManagement {
 //     id("org.gradle.toolchains.foojay-resolver-convention") version("1.0.0")
 // }
 
-rootProject.name = "Metrolist"
+rootProject.name = "DJ EDGAR"
 include(":app")
 include(":innertube")
 include(":kugou")
@@ -41,3 +41,4 @@ include(":simpmusic")
 //        substitute(module("com.github.mostafaalagamy:MetroExtractor")).using(project(":extractor"))
 //    }
 //}
+
